@@ -1,4 +1,4 @@
-import EnhancedPolyphoneSynthesizer from "../../../WebstormProjects/portfolio/portfolio/src/components/enhanced-polyphone-synthesizer"
+import EnhancedPolyphoneSynthesizer from "@/components/enhanced-polyphone-synthesizer"
 
 export default function Home() {
   return (
